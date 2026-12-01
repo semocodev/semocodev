@@ -12,6 +12,9 @@ jobs:
     steps:
       - uses: athul/waka-readme@master
         with:
+          # WakaTime ya no admite API keys en su API de stats (solo OAuth),
+          # así que se usa Wakapi (API compatible). El secret contiene la API key de Wakapi.
+          API_BASE_URL: https://wakapi.dev/api/compat/wakatime
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           # following flags are required, only if this is not on
           # profile readme, remove the leading `#` to use them
