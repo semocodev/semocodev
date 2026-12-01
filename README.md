@@ -44,11 +44,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   1 hr 38 mins          ███████████░░░░░░░░░░░░░░   44.02 %
-HCL          43 mins               █████░░░░░░░░░░░░░░░░░░░░   19.72 %
-Other        31 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.26 %
-Terraform    22 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.03 %
-Bash         13 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.08 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
