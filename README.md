@@ -35,7 +35,7 @@
 
 - 🔭 I’m Telecom enginner passionate about using technology to solve society problems and I’m always learning to keep my skills up to date and copy with changes in technology
 - :evergreen_tree: Currently working on ForestTech (Forest 4.0) and IoT projects related with nature.
-- 📫 Contact me : <a href="mailto:smorcuend@gmail.com">send me an E-mail</a>
+- 📫 Contact me at [Linkedin](https://www.linkedin.com/in/smorcuend/)
 - ⚡ Fun fact: I'm hortelano and climbing addict
 
 ### [Code stats](https://codestats.net/users/smorcuend)
