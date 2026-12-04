@@ -44,7 +44,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+YAML          1 hrs 18 mins         ████████████████░░░░░░░░░   63.51 %
+Markdown      0 hrs 20 mins         ████▒░░░░░░░░░░░░░░░░░░░░   16.67 %
+Unknown       0 hrs 10 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 %
+Arduino       0 hrs 5 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 %
+Json          0 hrs 4 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.02 %
 ```
 
 <!--END_SECTION:waka-->
