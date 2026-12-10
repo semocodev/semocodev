@@ -44,11 +44,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-YAML          0 hrs 47 mins         ████████████████░░░░░░░░░   63.66 %
-Markdown      0 hrs 13 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.14 %
-Unknown       0 hrs 6 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 %
-Arduino       0 hrs 5 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.55 %
-Objective-c   0 hrs 3 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
